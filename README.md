@@ -34,7 +34,7 @@ Le développement s'organise autour d'une équipe de 3 développeurs. Voici la s
 ### 2. Démarrer sur le projet
 1. **Cloner le dépôt :**
    ```bash
-   git clone https://github.com/Alodotech/avistrack.git
+   git clone https://github.com/Aurelazk/avistrack.git
    cd avistrack
    ```
 2. **Se placer sur la branche dev :**
